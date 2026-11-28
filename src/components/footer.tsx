@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Logo from "@/components/logo";
+import DevCredit from "@/components/dev-credit";
 
 export default function Footer() {
   return (
@@ -31,8 +32,9 @@ export default function Footer() {
           </ul>
         </div>
       </div>
-      <div className="border-t hairline py-4 text-center text-xs text-sand/70">
+      <div className="border-t hairline px-4 pt-4 pb-8 text-center text-xs text-sand/70">
         فُنون © {new Date().getFullYear()} — صُنع بحُبّ للفن العربي
+        <DevCredit className="mt-8" />
       </div>
     </footer>
   );
