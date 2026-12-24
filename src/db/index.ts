@@ -1,9 +1,9 @@
 import { drizzle } from "drizzle-orm/node-postgres";
 import { Pool } from "pg";
 
-// Neon integration injects NEON_DATABASE_URL; keep DATABASE_URL for
-// compatibility with deployments that use the generic variable name.
-const databaseUrl = process.env.DATABASE_URL ?? process.env.NEON_DATABASE_URL;
+// Prefer the Neon-managed URL injected by the Vercel integration;
+// DATABASE_URL is the fallback for local and other deployments.
+const databaseUrl = process.env.NEON_DATABASE_URL ?? process.env.DATABASE_URL;
 
 const globalForDb = globalThis as typeof globalThis & {
   __arenaNextJsPostgresqlPool?: Pool;
