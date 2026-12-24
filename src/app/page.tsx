@@ -110,21 +110,21 @@ export default async function HomePage() {
             <div className="anim-float absolute end-4 top-2 w-60 rotate-[5deg]">
               <div className="card overflow-hidden border-line-strong shadow-2xl shadow-black/50">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src="/art/painting-1.jpg" alt="لوحة مائية" className="aspect-4/5 w-full object-cover" />
+                <img src="https://res.cloudinary.com/kyizpwtu/image/upload/f_auto,q_auto/v1798078428/funoon/painting-1.jpg" alt="لوحة مائية" className="aspect-4/5 w-full object-cover" />
                 <div className="p-3"><TypeChip type="painting" /></div>
               </div>
             </div>
             <div className="anim-float absolute end-52 top-40 w-56 rotate-[-7deg]" style={{ animationDelay: "1.4s" }}>
               <div className="card overflow-hidden border-line-strong shadow-2xl shadow-black/50">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src="/art/photo-1.jpg" alt="لقطة سينمائية" className="aspect-square w-full object-cover" />
+                <img src="https://res.cloudinary.com/kyizpwtu/image/upload/f_auto,q_auto/v1798078447/funoon/photo-1.jpg" alt="لقطة سينمائية" className="aspect-square w-full object-cover" />
                 <div className="p-3"><TypeChip type="photography" /></div>
               </div>
             </div>
             <div className="anim-float absolute end-10 top-64 w-52 rotate-[3deg]" style={{ animationDelay: "2.6s" }}>
               <div className="card overflow-hidden border-line-strong shadow-2xl shadow-black/50">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src="/art/music-1.jpg" alt="آلة العود" className="aspect-4/3 w-full object-cover" />
+                <img src="https://res.cloudinary.com/kyizpwtu/image/upload/f_auto,q_auto/v1798078467/funoon/music-1.jpg" alt="آلة العود" className="aspect-4/3 w-full object-cover" />
                 <div className="p-3"><TypeChip type="music" /></div>
               </div>
             </div>
